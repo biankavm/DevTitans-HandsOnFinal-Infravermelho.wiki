@@ -2,6 +2,11 @@
 Essa Wiki resume as atividades desenvolvidas em cada semana durante o projeto do HandsOn Final do DevTitans.
 
 # Semana 1 - 07/01 a 09/01
+- Início do desenvolvimento do protótipo 
+- Estudos acerca da HAL para o infravermelho 
+- Início do desenvolvimento do driver
+
+
 # Semana 2 - 14/01 a 16/01
 # Semana 3 - 21/01 a 23/01
 # Semana 4 - 28/01 a 30/01
