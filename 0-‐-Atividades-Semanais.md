@@ -2,9 +2,12 @@
 Essa Wiki resume as atividades desenvolvidas em cada semana durante o projeto do HandsOn Final do DevTitans.
 
 # Semana 1 - 07/01 a 09/01
+- Criação do Kanbam e definição das atividades
 - Início do desenvolvimento do protótipo 
 - Estudos acerca da HAL para o infravermelho 
 - Início do desenvolvimento do driver
+- Consenso sobre as funcionalidades do app final
+
 
 
 # Semana 2 - 14/01 a 16/01
