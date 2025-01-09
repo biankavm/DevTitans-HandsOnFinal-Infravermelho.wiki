@@ -5,7 +5,7 @@ Essa Wiki resume as atividades desenvolvidas em cada semana durante o projeto do
 - Estudos acerca do protótipo **(Ágata, Juan)**
 - Experimentos com o ESP32 utilizando o emissor e o receptor **(Ágata)**
 - Criação do Kanbam e definição das atividades **(Bianka)**
-- Início do desenvolvimento do protótipo **(Ágata, Juan)**
+- Início do desenvolvimento do protótipo **(Juan)**
 - Estudos acerca da HAL para o infravermelho **(Bianka, Mateus)**
 - Início do desenvolvimento do driver **(Bianka)**
 - Consenso sobre as funcionalidades do app final **(Todos)**
