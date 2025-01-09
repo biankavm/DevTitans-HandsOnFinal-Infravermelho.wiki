@@ -2,13 +2,13 @@
 Essa Wiki resume as atividades desenvolvidas em cada semana durante o projeto do HandsOn Final do DevTitans.
 
 # Semana 1 - 07/01 a 09/01
-- Estudos acerca do protótipo
-- Experimentos com o ESP32 (utilizando o emissor e o receptor)
-- Criação do Kanbam e definição das atividades
-- Início do desenvolvimento do protótipo 
-- Estudos acerca da HAL para o infravermelho 
-- Início do desenvolvimento do driver
-- Consenso sobre as funcionalidades do app final
+- Estudos acerca do protótipo **(Nome dos responsáveis)**
+- Experimentos com o ESP32 utilizando o emissor e o receptor **(Nome dos responsáveis)**
+- Criação do Kanbam e definição das atividades **(Bianka)**
+- Início do desenvolvimento do protótipo **(Nome dos responsáveis)**
+- Estudos acerca da HAL para o infravermelho **(Bianka, Mateus)**
+- Início do desenvolvimento do driver **(Bianka)**
+- Consenso sobre as funcionalidades do app final **(Todos)**
 
 
 
