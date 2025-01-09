@@ -1,0 +1,1 @@
+Nesta wiki deve ser definido como será realizado o procedimento de criação do port para o celular G100.
