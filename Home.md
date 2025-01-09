@@ -1,1 +1,1 @@
-Welcome to the DevTitans-HandsOnFinal-Infravermelho wiki!
+Bem vindo a wiki do projeto final do DevTitans de Infravermelho. Nesta wiki, abordaremos as principais atividades realizadas no projeto, etapa por etapa. 
