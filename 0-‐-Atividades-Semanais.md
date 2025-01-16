@@ -18,9 +18,8 @@ Essa Wiki resume as atividades desenvolvidas em cada semana durante o projeto do
 - Montagem do protótipo **(Ágata, Juan)**
 - Estudo de protocolos IR e início do Firmware Emissor com protocolos **(Juan)**
 - Início do desenvolvimento do Firmware, apenas com rawbuf: Emissor e Receptor **(Ágata)**
-- 
 - Início de ajustes no driver para se adequar a nova arquitetura **(Bianka)**
-
+- Apresentação para a turma e orientador **(Bianka)**
 
 # Semana 3 - 21/01 a 23/01
 # Semana 4 - 28/01 a 30/01
