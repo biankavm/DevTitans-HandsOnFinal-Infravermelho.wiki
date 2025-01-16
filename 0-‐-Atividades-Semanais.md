@@ -15,8 +15,9 @@ Essa Wiki resume as atividades desenvolvidas em cada semana durante o projeto do
 - Construção da Apresentação **(Fernanda)**
 - Experimentos relacionados ao protótipo **(Ágata, Juan)**
 - Montagem do protótipo **(Ágata, Juan)**
-- Estudo de protocolos IR **(Juan)**
+- Estudo de protocolos IR e início do Firmware Emissor com protocolos **(Juan)**
 - Início do desenvolvimento do Firmware, apenas com rawbuf: Emissor e Receptor **(Ágata)**
+- 
 - Início de ajustes no driver para se adequar a nova arquitetura **(Bianka)**
 
 
