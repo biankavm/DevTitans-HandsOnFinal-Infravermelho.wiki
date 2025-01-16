@@ -13,6 +13,7 @@ Essa Wiki resume as atividades desenvolvidas em cada semana durante o projeto do
 
 # Semana 2 - 14/01 a 16/01
 - Construção da Apresentação **(Fernanda)**
+- Porte do G100 **(Fernanda)**
 - Experimentos relacionados ao protótipo **(Ágata, Juan)**
 - Montagem do protótipo **(Ágata, Juan)**
 - Estudo de protocolos IR e início do Firmware Emissor com protocolos **(Juan)**
