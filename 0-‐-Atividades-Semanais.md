@@ -12,6 +12,12 @@ Essa Wiki resume as atividades desenvolvidas em cada semana durante o projeto do
 - Definição dos prazos **(Todos)**
 
 # Semana 2 - 14/01 a 16/01
+- Construção da Apresentação **(Fernanda)**
+- Experimentos relacionados ao protótipo **(Ágata, Juan)**
+- Estudo de protocolos IR **(Juan)**
+- Início do desenvolvimento do Firmware apenas com rawbuf: Emissor e Receptor **(Ágata)**
+- 
+
 # Semana 3 - 21/01 a 23/01
 # Semana 4 - 28/01 a 30/01
 # Semana 5 - 04/02 a 06/02
