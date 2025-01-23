@@ -14,8 +14,16 @@ O Driver Mínimo foi criado com base no primeiro HandsOn, do smartlamp. Nós def
 - **usb_read_serial**: Lê resposta da porta serial.
 
 ## 2.1.1 Enviar Raw Data para o ESP
+O envio do RAW_DATA no esp32 ocorre ao enviar um comando do tipo `freq,500,1000,1500`, de modo que temos:
+![image](https://github.com/user-attachments/assets/9ff356d1-0161-4bd9-9fb4-177d14b3119f)
+
+Dessa forma, o comando SEND_freq é enviado ao firmware, e ele responde com SEND_OK, seguindo a lógica proposta.
 ## 2.1.2 Receber Raw Data do ESP
 ## 2.1.3 Criar Diretórios no SYS fs
+- Os dados estão sendo salvos no sysfs: 
+
+![image](https://github.com/user-attachments/assets/5a2cf75d-9fb5-4f92-9387-af4a36a80019)
+
 ## 2.1.4 Integrar Driver->ESP
 
 # 2.2 Descobrir qual HAL responsável pelo IR 
