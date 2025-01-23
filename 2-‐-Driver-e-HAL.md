@@ -23,6 +23,7 @@ O recebimento do dado está encaminhado, é possível observar na imagem abaixo 
 
 ![4940976479953596017](https://github.com/user-attachments/assets/2af39221-cf99-4db0-a2a1-7b9a9348ba87)
 
+Essa etapa ainda sofre com alguns problemas de tempo de execução, que será resolvido nas próximas semanas.
 
 ## 2.1.3 Criar Diretórios no SYS fs
 - Os dados estão sendo salvos no sysfs: 
