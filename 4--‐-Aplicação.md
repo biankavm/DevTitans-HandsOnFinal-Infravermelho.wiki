@@ -1,7 +1,21 @@
 # Funcionamento
 
-O aplicativo tem na sua tela de home um controle virtual que é inicialmente escuro, com botões cinzas, para indicar que os comandos ainda não foram configurados. Conforme os botões forem sendo configurados, os ícones das teclas ficam claros, indicando que foram configurados e estão prontos para uso pelo emissor.
+O aplicativo vai funcionar com base em 3 telas principais:
+1. Tela Inicial;
+2. Lista dos Comandos Salvos;
+3. Crie o seu Controle.
 
-A configuração das teclas começa quando o usuário seleciona um ícone do comando que quer configurar. Feito isso, são exibidas as mensagens "Configurar comando" e, depois disso, "Esperando comando...". Assim, o app aguarda que o usuário pressione o botão correspondente no controle físico. Quando o comando é reconhecido, o aplicativo mostra a mensagem "Comando configurado" e o ícone do controle virtual fica branco, indicando que ele está ativo e configurado
+## Sobre a Tela Inicial:
+Esta tela tem um design clean e funcional. Apresenta uma barra superior com o nome do app e um menu que direciona para mais informacoes sobre o app.
+No corpo da tela são apresentados dois botões que direcionam o usuário para as demais telas.
+Abaixo desses botões vem uma lista de acesso rápido para os controles já criados e salvos pelo usuário.
 
-Além disso, outra funcionalidade do aplicativo é a possibilidade de adicionar um comando específico, além dos já existentes. Com isso, o botão "Cadastrar Comando" possibilita que o usuário nomeie seu comando e o registre com o clique no controle. Dessa forma, teremos um aplicativo flexível para registrar diversos comandos de controles físicos.
+## Sobre a Tela da Lista de Comandos Salvos:
+Esta tela segue o mesmo estilo de design da tela anterior.
+No seu corpo está uma lista dos comandos já previamente salvos pelo usuário, e na lateral de cada comando um botão para adicionar o comando a um controle já salvo pelo usuário.
+Na parte inferior da tela tem um botão de adicionar/salvar mais um comando, que vai ser responsável por receber o sinal que o Receptor do IR capturar e salvar na lista. Ao apertar o botão, são exibidas as mensagens "Configurar comando" onde o usuário deve dar um nome para o comando e, depois disso, "Esperando comando...". Assim, o app aguarda a resposta do IR físico com o último comando recebido pelo receptor. Quando o comando é reconhecido, o aplicativo mostra a mensagem "Comando configurado" e o novo comando é adicionado a lista.
+E tbm um botão de remover algum dos comandos já listados.
+
+## Sobre a Tela de Crie o seu Controle:
+Esta tela segue o mesmo estilo de design da tela anterior.
+Esta tela é responsável pela parte de criar um novo controle, selecionando quais dos comandos salvos serão adicionados neste controle.
