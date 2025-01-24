@@ -19,3 +19,19 @@ E tbm um botão de remover algum dos comandos já listados.
 ## Sobre a Tela de Crie o seu Controle:
 Esta tela segue o mesmo estilo de design da tela anterior.
 Esta tela é responsável pela parte de criar um novo controle, selecionando quais dos comandos salvos serão adicionados neste controle.
+
+
+# Atividades
+
+## 4.1 Descobrir como funciona a HAL do IR
+Pesquisas feitas e alinhamento com o time de driver e HAL, que estão customizando a ConsumerIR para as necessidades do nosso projeto.
+### (22/01/25)
+
+## 4.2 Definicão das Telas do App
+Definicao já concluída e descrita acima.
+### (23/01/25)
+
+## 4.3 Primeira versão das Telas e do App
+Em andamento.
+
+## 4.4 Aperfeicoamento do App e design
