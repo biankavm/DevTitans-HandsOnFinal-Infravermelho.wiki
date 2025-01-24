@@ -34,4 +34,4 @@ Definicao já concluída e descrita acima.
 ## 4.3 Primeira versão das Telas e do App
 Em andamento.
 
-## 4.4 Aperfeicoamento do App e design
+## 4.4 Aperfeicoamento do App e design bonito e amigável
