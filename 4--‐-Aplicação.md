@@ -68,14 +68,28 @@ Esta tela é responsável pela parte de criar um novo controle, selecionando qua
 # Atividades
 
 ## 4.1 Descobrir como funciona a HAL do IR
-Pesquisas feitas e alinhamento com o time de driver e HAL, que estão customizando a ConsumerIR para as necessidades do nosso projeto.
 ### (22/01/25)
+Pesquisas feitas e alinhamento com o time de driver e HAL, que estão customizando a ConsumerIR para as necessidades do nosso projeto.
+
 
 ## 4.2 Definicão das Telas do App
-Definicao já concluída e descrita acima.
+
 ### (23/01/25)
+Definicao já concluída e descrita acima.
+### (30/01/25)
+Modelo das telas idealizado por Ágata e Maria Fernanda:
+![-4958835911748070994_121](https://github.com/user-attachments/assets/8a767417-7df5-43ac-a80e-93eadc4e497f)
 
 ## 4.3 Primeira versão das Telas e do App
-Em andamento.
+As primeiras telas comecaram a ser feitas por Ágata e Maria Fernanda.
+Andamento da tela inicial e menu lateral:
+![IMG_20250130_182237057_HDR](https://github.com/user-attachments/assets/fcc93fbb-c688-4fe3-bdcc-a280fe17ba08)
+![IMG_20250130_182244638_HDR](https://github.com/user-attachments/assets/82f33568-4d42-4c2f-b634-6688c0060f97)
 
-## 4.4 Aperfeicoamento do App e design bonito e amigável
+## 4.4 Banco de Dados
+Ágata já comecou a desenvolver o bando de dados do app.
+O banco vai salvar os comandos salvos pelo usuário e vai ser acessado quando o usuário quiser selecionar os comandos e criar o seu controle personalizado.
+
+## 4.5 Integracao com CostumerIrManager personalizado
+
+## 4.5 Aperfeicoamento do App e design bonito e amigável
