@@ -17,8 +17,7 @@ O Driver Mínimo foi criado com base no primeiro HandsOn, do smartlamp. Nós def
 ![image](https://github.com/user-attachments/assets/43ffe13c-67fe-464f-9f4b-8069f5f8a850)
 
 ## 2.1.2 Receber Raw Data do ESP
-![image](https://github.com/user-attachments/assets/99cbc92d-4498-47cf-aa75-9c64d515cf43)
-
+![image](https://github.com/user-attachments/assets/d8ef64eb-ad65-4d19-a824-7838758ba2b7)
 
 ## 2.1.3 Criar Diretórios no SYS fs
 - Os dados estão sendo salvos no sysfs: 
