@@ -81,10 +81,15 @@ Modelo das telas idealizado por Ágata e Maria Fernanda:
 ![-4958835911748070994_121](https://github.com/user-attachments/assets/8a767417-7df5-43ac-a80e-93eadc4e497f)
 
 ## 4.3 Primeira versão das Telas e do App
-As primeiras telas comecaram a ser feitas por Ágata e Maria Fernanda.
-Andamento da tela inicial e menu lateral:
+As primeiras telas comecaram a ser feitas por Ágata e Maria Fernanda:
+Tela inicial:
+![IMG_20250130_183209361_HDR](https://github.com/user-attachments/assets/592a2c88-453c-43b9-8e15-ab41958ba619)
+Lista de comandos salvos:
 ![IMG_20250130_182237057_HDR](https://github.com/user-attachments/assets/fcc93fbb-c688-4fe3-bdcc-a280fe17ba08)
+Menu lateral:
 ![IMG_20250130_182244638_HDR](https://github.com/user-attachments/assets/82f33568-4d42-4c2f-b634-6688c0060f97)
+Sobre o app:
+![IMG_20250130_183315220_HDR~2](https://github.com/user-attachments/assets/88c55fac-8397-4ec7-b03a-0de010bbf7c6)
 
 ## 4.4 Banco de Dados
 Ágata já comecou a desenvolver o bando de dados do app.
