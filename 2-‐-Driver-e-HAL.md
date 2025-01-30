@@ -14,9 +14,11 @@ O Driver Mínimo foi criado com base no primeiro HandsOn, do smartlamp. Nós def
 - **usb_read_serial**: Lê resposta da porta serial.
 
 ## 2.1.1 Enviar Raw Data para o ESP
-![image](https://github.com/user-attachments/assets/43ffe13c-67fe-464f-9f4b-8069f5f8a850)
-
+O envio do dado já está sendo feito corretamente, com o resultado esperado `SEND_OK`.
+![image](https://github.com/user-attachments/assets/83f92dfd-460a-4147-be3d-c63e51c4a71c)
 ## 2.1.2 Receber Raw Data do ESP
+O dado também já está sendo recebido com sucesso. Houveram vários problemas nessa parte, devido a read_serial que não estava processando os dados corretamente. No fim, percebi que o grande problema estava no tamanho do buffer da resposta completa. As vezes, o valor do sinal era muito grande, e o buffer não conseguia suportar tudo. Aumentei o tamanho do buffer de 100 para 500 e o problema foi resolvido.
+
 ![image](https://github.com/user-attachments/assets/d8ef64eb-ad65-4d19-a824-7838758ba2b7)
 
 ## 2.1.3 Criar Diretórios no SYS fs
