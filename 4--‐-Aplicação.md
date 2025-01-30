@@ -20,6 +20,50 @@ E tbm um botão de remover algum dos comandos já listados.
 Esta tela segue o mesmo estilo de design da tela anterior.
 Esta tela é responsável pela parte de criar um novo controle, selecionando quais dos comandos salvos serão adicionados neste controle.
 
+# Estrutura da Aplicação no Android Studio (passível de mudança)
+
+├── 📂 ui (Interface do Usuário - Jetpack Compose)
+
+│ ├── 📂 screens (Telas do aplicativo)
+
+│ │ ├── HomeScreen.kt (Tela inicial) 
+
+│ │ ├── CreateControlScreen.kt (Criar novo controle)
+
+│ │ ├── SavedCommandsScreen.kt (Lista de comandos salvos) 
+
+│ │ ├── ControlDetailScreen.kt (Detalhes de um controle específico)
+
+│ │ ├── SideMenu.kt (Menu lateral de navegação) 
+
+│ ├── 📂 theme (Configuração de cores e estilos)
+
+├── 📂 navigation (Gerenciamento de navegação entre telas)
+
+│ ├── NavGraph.kt (Define as rotas e telas do app) 
+
+├── 📂 data (Camada de dados: Banco de dados e Repositórios)
+
+│ ├── 📂 database (Banco de dados Room - Persistência de dados)
+
+│ │ ├── AppDatabase.kt (Instância do banco de dados Room)
+
+│ │ ├── Command.kt (Entidade que representa um comando IR)
+
+│ │ ├── Control.kt (Entidade que representa um controle personalizado)
+
+│ │ ├── CommandDao.kt (DAO para gerenciar comandos no banco)
+
+│ │ ├── ControlDao.kt (DAO para gerenciar controles no banco)
+
+│ ├── 📂 repository (Gerencia a comunicação entre UI e Banco de Dados)
+
+│ │ ├── CommandRepository.kt (Lida com as operações dos comandos IR)
+
+│ │ ├── ControlRepository.kt (Lida com as operações dos controles)
+
+├── MainActivity.kt (Atividade principal do aplicativo - Ponto de entrada)
+
 
 # Atividades
 
