@@ -1,5 +1,5 @@
 Equipe:
-Bianka, José e Mateus Pantoja
+Bianka e Mateus Pantoja
 
 # 2.1 Driver mínimo
 
