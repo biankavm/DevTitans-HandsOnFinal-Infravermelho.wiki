@@ -5,7 +5,7 @@ Nesta wiki deve ser explicado como foi feito o processo de montagem do protótip
 * Juan Veiga
 
 # Imagem do Protótipo
-xxx
+![Visão final do protótipo](https://github.com/biankavm/DevTitans-HandsOnFinal-Infravermelho/blob/main/Imagens/Imagens%20Projeto/Prototipo_final.jpeg)
 
 # Montagem
 Baseamos a montagem da seguinte forma:
