@@ -7,18 +7,27 @@ O aplicativo vai funcionar com base em 3 telas principais:
 
 ## Sobre a Tela Inicial:
 Esta tela tem um design clean e funcional. Apresenta uma barra superior com o nome do app e um menu que direciona para mais informacoes sobre o app.
+
 No corpo da tela são apresentados dois botões que direcionam o usuário para as demais telas.
+
 Abaixo desses botões vem uma lista de acesso rápido para os controles já criados e salvos pelo usuário.
+
 
 ## Sobre a Tela da Lista de Comandos Salvos:
 Esta tela segue o mesmo estilo de design da tela anterior.
+
 No seu corpo está uma lista dos comandos já previamente salvos pelo usuário, e na lateral de cada comando um botão para adicionar o comando a um controle já salvo pelo usuário.
+
 Na parte inferior da tela tem um botão de adicionar/salvar mais um comando, que vai ser responsável por receber o sinal que o Receptor do IR capturar e salvar na lista. Ao apertar o botão, são exibidas as mensagens "Configurar comando" onde o usuário deve dar um nome para o comando e, depois disso, "Esperando comando...". Assim, o app aguarda a resposta do IR físico com o último comando recebido pelo receptor. Quando o comando é reconhecido, o aplicativo mostra a mensagem "Comando configurado" e o novo comando é adicionado a lista.
+
 E tbm um botão de remover algum dos comandos já listados.
+
 
 ## Sobre a Tela de Crie o seu Controle:
 Esta tela segue o mesmo estilo de design da tela anterior.
+
 Esta tela é responsável pela parte de criar um novo controle, selecionando quais dos comandos salvos serão adicionados neste controle.
+
 
 # Estrutura da Aplicação no Android Studio (passível de mudança)
 
@@ -78,18 +87,25 @@ Pesquisas feitas e alinhamento com o time de driver e HAL, que estão customizan
 Definicao já concluída e descrita acima.
 ### (30/01/25)
 Modelo das telas idealizado por Ágata e Maria Fernanda:
-![-4958835911748070994_121](https://github.com/user-attachments/assets/8a767417-7df5-43ac-a80e-93eadc4e497f)
+
+<img src="https://github.com/biankavm/DevTitans-HandsOnFinal-Infravermelho/blob/main/Imagens/Imagens%20Projeto/Telas_canvas.jpeg" alt="Crie seu Controle" width="1000">
+
 
 ## 4.3 Primeira versão das Telas e do App
 As primeiras telas comecaram a ser feitas por Ágata e Maria Fernanda:
+
 Tela inicial:
-![IMG_20250130_183209361_HDR](https://github.com/user-attachments/assets/592a2c88-453c-43b9-8e15-ab41958ba619)
+
+<img src="https://github.com/biankavm/DevTitans-HandsOnFinal-Infravermelho/blob/main/Imagens/Imagens%20Projeto/Aplicacao_controlesCriados.png" alt="Crie seu Controle" width="200">
+
+Crie seu Controle:
+
+<img src="https://github.com/biankavm/DevTitans-HandsOnFinal-Infravermelho/blob/main/Imagens/Imagens%20Projeto/Aplicacao_telaInicial.png" alt="Crie seu Controle" width="200">
+
 Lista de comandos salvos:
-![IMG_20250130_182237057_HDR](https://github.com/user-attachments/assets/fcc93fbb-c688-4fe3-bdcc-a280fe17ba08)
-Menu lateral:
-![IMG_20250130_182244638_HDR](https://github.com/user-attachments/assets/82f33568-4d42-4c2f-b634-6688c0060f97)
-Sobre o app:
-![IMG_20250130_183315220_HDR~2](https://github.com/user-attachments/assets/88c55fac-8397-4ec7-b03a-0de010bbf7c6)
+
+<img src="https://github.com/biankavm/DevTitans-HandsOnFinal-Infravermelho/blob/main/Imagens/Imagens%20Projeto/Aplicacao_teste1.png" alt="Crie seu Controle" width="200">
+
 
 ## 4.4 Banco de Dados
 Ágata já comecou a desenvolver o bando de dados do app.
