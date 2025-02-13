@@ -308,7 +308,7 @@ class ConsumerIr : public BnConsumerIr {
 
 [...]
 ```
-# Implementar/Adequar Framework Service.
+# 2.5 Implementar/Adequar Framework Service.
 Enquanto o padrão AOSP para o serviço Consumer IR oferece métodos para transmitir sinais (como o transmit()) e para obter as faixas de frequência suportadas (como o getCarrierFrequencies()), ele não inclui, originalmente, uma funcionalidade para receber padrões IR. Esse método adicional permite que o serviço também capture um padrão IR, retornando-o como um array de inteiros, ampliando as capacidades do serviço além do que é previsto pelo AOSP.
 
 ```
