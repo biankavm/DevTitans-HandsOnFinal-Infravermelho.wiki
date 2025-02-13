@@ -29,6 +29,13 @@ O dado também já está sendo recebido com sucesso. Houveram vários problemas 
 ## 2.1.4 Integrar Driver->ESP
 
 # 2.2 Descobrir qual HAL responsável pelo IR 
+Para encontrar a implementação da HAL ConsumerIr, iniciei analisando dispositivos que já possuem suporte para essa funcionalidade. Um dos fabricantes que implementam esse recurso é a Xiaomi, cujos dispositivos utilizam um transmissor de infravermelho para enviar sinais compatíveis com diversos aparelhos eletrônicos.
+
+A primeira abordagem foi investigar os arquivos do sistema presentes nos dispositivos Xiaomi que possuem essa funcionalidade, buscando por implementações específicas da HAL ConsumerIr. Durante essa análise, observei os serviços que eram usados ao executar apps que implementavam controles remotos.
+
+Com as informações de serviços e arquivos comentários nos arquivos, realizei
+uma analise do código-fonte do AOSP (Android Open Source Project) para verificar como essa HAL está estruturada. Além disso, utilizei a ferramenta Android Code Search para localizar implementações relevantes e entender como essa HAL era referenciada dentro do código-fonte.
+
 
 # 2.3 Implementar/Adequar a Lib que interage com Driver
 ## 2.3.1 Add Funcionalidade acesso Driver
