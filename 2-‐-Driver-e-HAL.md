@@ -43,7 +43,11 @@ No AOSP, a HAL ConsumerIr está definida dentro da estrutura das interfaces de h
 Dentro desse diretório, encontrei a interface HIDL correspondente à ConsumerIr, que define os métodos essenciais para a comunicação entre o framework Android e o driver de hardware responsável pela transmissão de sinais infravermelhos.
 
 Além disso, no Android 11 em diante, muitas implementações migraram para o AIDL, sendo necessário verificar:
+
 `hardware/interfaces/consumerir/`
+
+## 2.2.2 Libs que conversa com Driver
+
 
 # 2.3 Implementar/Adequar a Lib que interage com Driver
 ## 2.3.1 Add Funcionalidade acesso Driver
