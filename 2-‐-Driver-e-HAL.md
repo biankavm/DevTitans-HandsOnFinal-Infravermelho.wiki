@@ -35,7 +35,15 @@ A primeira abordagem foi investigar os arquivos do sistema presentes nos disposi
 
 Com as informações de serviços e arquivos comentários nos arquivos, realizei
 uma analise do código-fonte do AOSP (Android Open Source Project) para verificar como essa HAL está estruturada. Além disso, utilizei a ferramenta Android Code Search para localizar implementações relevantes e entender como essa HAL era referenciada dentro do código-fonte.
+## 2.2.1 Localizando a HAL no AOSP
+No AOSP, a HAL ConsumerIr está definida dentro da estrutura das interfaces de hardware. Para encontrá-la, naveguei até os seguintes diretórios:
 
+`hardware/interfaces/consumerir/`
+
+Dentro desse diretório, encontrei a interface HIDL correspondente à ConsumerIr, que define os métodos essenciais para a comunicação entre o framework Android e o driver de hardware responsável pela transmissão de sinais infravermelhos.
+
+Além disso, no Android 11 em diante, muitas implementações migraram para o AIDL, sendo necessário verificar:
+`hardware/interfaces/consumerir/`
 
 # 2.3 Implementar/Adequar a Lib que interage com Driver
 ## 2.3.1 Add Funcionalidade acesso Driver
