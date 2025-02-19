@@ -27,6 +27,8 @@ O dado também já está sendo recebido com sucesso. Houveram vários problemas 
 ![image](https://github.com/user-attachments/assets/5a2cf75d-9fb5-4f92-9387-af4a36a80019)
 
 ## 2.1.4 Integrar Driver->ESP
+- Driver enviando comandos para o firmware emitir:
+![dev-driver](https://github.com/user-attachments/assets/c20b2f44-f112-4373-bea2-3b4abcdc784c)
 
 # 2.2 Descobrir qual HAL responsável pelo IR 
 Para encontrar a implementação da HAL ConsumerIr, iniciei analisando dispositivos que já possuem suporte para essa funcionalidade. Um dos fabricantes que implementam esse recurso é a Xiaomi, cujos dispositivos utilizam um transmissor de infravermelho para enviar sinais compatíveis com diversos aparelhos eletrônicos.
